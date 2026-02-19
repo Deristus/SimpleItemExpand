@@ -1,0 +1,8 @@
+## Interface: 20504, 20505
+## Title: SimpleItemExpand
+## Notes: Alt+Hover character equipment slots to show equippable items from bags and bank (when open). Click-to-equip and drag supported.
+## Author: Deristus - Dreamscythe - US
+## Version: 1.0.1
+## X-Curse-Project-ID: 0
+
+SimpleItemExpand.lua
